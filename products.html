@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" data-attr="lang:meta.lang">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<!-- PLACEHOLDER DOMAIN: replace https://aeonrealms.com with the real domain across all files -->
+<title data-text="pages.products.title">Products | AEONREALM V3 & V1</title>
+<meta name="description" content="AEONREALM health technology combines PEMF, 660/850 nm red light, VAT vibration and hydrogen therapy. Explore V3 and V1 and calculate your payback.">
+<link rel="canonical" href="https://aeonrealms.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AEONREALM">
+<meta property="og:url" content="https://aeonrealms.com/">
+<meta property="og:title" content="AEONREALM | Health Tech Recovery Systems">
+<meta property="og:description" content="AEONREALM health technology combines PEMF, 660/850 nm red light, VAT vibration and hydrogen therapy. Explore V3 and V1 and calculate your payback.">
+<meta property="og:image" content="https://aeonrealms.com/assets/product-a-01.jpg">
+<style>
+
+
+/* Self-hosted fonts (offline-ready, latin subset) */
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400 700;font-display:swap;
+  src:url("assets/fonts/dm-sans-latin.woff2") format("woff2")}
+@font-face{font-family:"Sora";font-style:normal;font-weight:600 800;font-display:swap;
+  src:url("assets/fonts/sora-latin.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;
+  src:url("assets/fonts/ibm-plex-mono-latin-400.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;
+  src:url("assets/fonts/ibm-plex-mono-latin-500.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:600;font-display:swap;
+  src:url("assets/fonts/ibm-plex-mono-latin-600.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:700;font-display:swap;
+  src:url("assets/fonts/ibm-plex-mono-latin-700.woff2") format("woff2")}
+:root{
+  --ink:#1a1d21; --sub:#5f666e; --line:#d6dbe0; --paper:#fff;
+  --wash:#eef1f3; --tag:#20242a;
+  --accent:#0f766e; --accent-hover:#0b5c56; --accent-soft:#e6f2f0; --surface:#ffffff;
+  --radius:4px; --radius-lg:8px; --radius-pill:999px;
+  --ease:cubic-bezier(.22,.61,.36,1); --dur:.22s;
+  --shadow-hover:0 12px 28px rgba(26,29,33,.09);
+  --sec-py:clamp(64px,8vw,104px);
+  --font-display:"Sora",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --font-body:"DM Sans",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);
+  color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.logo,.lead,.stat b,.roi-result-value b{font-family:var(--font-display)}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+svg{display:block}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Navigation */
+header.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;
+  justify-content:space-between;height:64px;padding:0 clamp(18px,4vw,56px);
+  background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:22px;letter-spacing:6px}
+.logo small{display:block;font-size:8px;letter-spacing:3px;color:var(--sub);font-weight:600;margin-top:-2px}
+nav.menu{display:flex;gap:clamp(14px,2.4vw,34px)}
+nav.menu a{font-size:14px;color:#42474e;position:relative;padding:6px 0}
+nav.menu a:hover,nav.menu a.active{color:var(--ink)}
+nav.menu a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:width .25s var(--ease)}
+nav.menu a:hover::after,nav.menu a.active::after{width:100%}
+.nav-wa{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);
+  border-radius:999px;padding:8px 14px;font-size:12px;font-weight:600}
+.nav-wa:hover{background:var(--ink);color:#fff}
+
+/* Grayscale numeric-label placeholder (fallback before image loads) */
+.tile{position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f7f8f9 0%,#e9ebee 48%,#dfe2e6 100%);
+  border:1px solid var(--line)}
+.tile::before{content:"";position:absolute;inset:0;opacity:.5;
+  background:repeating-linear-gradient(45deg,rgba(255,255,255,.55) 0 1px,rgba(0,0,0,.018) 1px 2px,rgba(255,255,255,0) 2px 9px)}
+.tile::after{content:"";position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);
+  width:20%;height:56%;border-radius:44% 44% 30% 30%/26% 26% 12% 12%;
+  background:linear-gradient(160deg,#fbfcfd,#cfd3d8);border:1px solid rgba(90,98,108,.25);
+  box-shadow:inset 0 8px 20px rgba(255,255,255,.9),0 18px 40px rgba(40,46,54,.12)}
+.tile .glyph{position:absolute;left:50%;top:34%;transform:translate(-50%,-50%);
+  width:9%;aspect-ratio:1;border-radius:50%;border:2px solid rgba(90,98,108,.3);
+  background:rgba(255,255,255,.35);z-index:1}
+/* Placeholder texture is hidden by default and only shown as an onerror
+   fallback (.img-error), so the CSS silhouette never flashes before the
+   real image is ready. */
+.photo-img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;display:block}
+.tile::before,.tile::after,.tile .glyph{display:none}
+.tile.img-error::before,.tile.img-error::after,.tile.img-error .glyph{display:block}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-mono);
+  font-size:11px;letter-spacing:.5px;line-height:1}
+.tag .num{background:var(--tag);color:#fff;font-weight:700;padding:6px 8px;border-radius:var(--radius)}
+.tag .lab{color:var(--sub);text-transform:uppercase;letter-spacing:1.4px;font-size:10px}
+.corner{position:absolute;z-index:2;top:16px;left:16px}
+.corner-r{position:absolute;z-index:2;top:16px;right:16px}
+.badge{position:absolute;z-index:2;left:16px;bottom:16px;font-family:var(--font-mono);
+  font-size:10px;color:var(--sub);letter-spacing:1px;text-transform:uppercase}
+.cross{position:absolute;z-index:2;width:12px;height:12px;opacity:.5}
+.cross::before,.cross::after{content:"";position:absolute;background:var(--sub)}
+.cross::before{left:50%;top:0;width:1px;height:100%;transform:translateX(-50%)}
+.cross::after{top:50%;left:0;height:1px;width:100%;transform:translateY(-50%)}
+.c-tl{top:8px;left:8px}.c-tr{top:8px;right:8px}.c-bl{bottom:8px;left:8px}.c-br{bottom:8px;right:8px}
+
+/* Home product stage */
+main.home{padding-top:64px}
+.prod-stage{height:calc(100vh - 64px);min-height:560px;position:relative;overflow:hidden;border-bottom:1px solid var(--line);overscroll-behavior-x:none}
+.prod-stage .photo{position:absolute;inset:0;cursor:pointer;transition:background .5s ease,transform .42s cubic-bezier(.22,.61,.36,1);touch-action:pan-y}
+.prod-stage .photo.dragging{transition:none}
+.prod-stage .photo::before{content:"";display:block;position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(255,255,255,.66) 0%,rgba(255,255,255,.1) 46%,rgba(255,255,255,0) 72%)}
+.view-hint{position:absolute;z-index:3;left:clamp(22px,6vw,90px);top:50%;transform:translateY(-50%);max-width:430px;pointer-events:none}
+.view-hint h1,.view-hint h2{font-weight:800;line-height:1}
+.view-hint h1 span,.view-hint h2 span{display:block}
+.view-hint h1 span:first-child,.view-hint h2 span:first-child{font-size:clamp(26px,3.4vw,44px);letter-spacing:.06em;color:#262b30}
+.view-hint h1 span:last-child,.view-hint h2 span:last-child{font-size:clamp(44px,5.4vw,72px);letter-spacing:-.055em;margin-top:2px}
+.view-hint p{margin-top:20px;color:#4c525a;font-size:14px;max-width:330px;line-height:1.6}
+.view-hint .clk{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-family:var(--font-mono);
+  font-size:12px;letter-spacing:1px;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:6px}
+.view-hint .clk .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+
+/* Shared switcher */
+.switcher{position:absolute;z-index:5;left:50%;bottom:28px;transform:translateX(-50%);
+  display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.92);border:1px solid var(--line);
+  padding:10px 14px;border-radius:var(--radius-pill);box-shadow:0 8px 24px rgba(26,29,33,.10)}
+.prod-tabs{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.prod-tabs button{padding:8px 16px;font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--sub)}
+.prod-tabs button.on{background:var(--ink);color:#fff}
+.sw-div{width:1px;height:22px;background:var(--line)}
+.swatches{display:flex;gap:9px;align-items:center}
+.swatch{width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);transition:transform .15s}
+.swatch.on{transform:scale(1.25);box-shadow:0 0 0 2px var(--ink)}
+.arrow{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.2s}
+.arrow:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.switch-hint{position:absolute;z-index:3;right:clamp(18px,4vw,56px);bottom:38px;font-family:var(--font-mono);
+  font-size:10px;color:var(--sub);letter-spacing:1px}
+.stage-num{position:absolute;z-index:3;left:clamp(22px,6vw,90px);top:96px;font-family:var(--font-mono);
+  font-size:11px;letter-spacing:2px;color:var(--sub)}
+
+/* ROI calculator */
+.roi-section{background:var(--wash);border-top:1px solid var(--line);padding:var(--sec-py) clamp(18px,6vw,90px);scroll-margin-top:64px}
+.roi-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.roi-head h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-1.2px;font-weight:800;line-height:1.1}
+.roi-head p{color:var(--sub);font-size:14px;max-width:480px;margin-top:10px}
+.roi-formula{font-family:var(--font-mono);font-size:10px;line-height:1.6;letter-spacing:.5px;color:var(--sub);
+  background:var(--surface);border:1px solid var(--line);padding:10px 14px;border-radius:var(--radius);max-width:520px}
+.roi-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:18px;align-items:stretch}
+.roi-inputs,.roi-output{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg)}
+.roi-inputs{padding:26px}
+.roi-presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.roi-preset{border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-family:var(--font-mono);
+  font-size:11px;font-weight:700;letter-spacing:.6px;color:var(--sub);transition:.18s}
+.roi-preset:hover{border-color:var(--ink);color:var(--ink)}
+.roi-preset.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.roi-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.roi-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.roi-field-label{font-family:var(--font-mono);font-size:10px;letter-spacing:1.2px;color:var(--sub)}
+.roi-field-box{display:flex;align-items:center;height:46px;border:1px solid var(--line);background:#fbfbfc;padding:0 12px;transition:border-color .2s}
+.roi-field-box:focus-within{border-color:var(--ink)}
+.roi-affix{font-family:var(--font-mono);font-size:11px;color:var(--sub);white-space:nowrap}
+.roi-input{width:100%;min-width:0;border:0;outline:0;background:transparent;font-size:18px;font-weight:700;
+  color:var(--ink);font-variant-numeric:tabular-nums;padding:0 6px}
+.roi-output{padding:26px;display:flex;flex-direction:column;justify-content:center;gap:0}
+.roi-result{border-bottom:1px solid var(--line);padding:14px 0}
+.roi-result:first-child{padding-top:0}
+.roi-result:last-child{border-bottom:0;padding-bottom:0}
+.roi-result-label{font-family:var(--font-mono);font-size:10px;letter-spacing:1.2px;color:var(--sub)}
+.roi-result-value{display:flex;align-items:baseline;gap:8px;margin-top:5px;flex-wrap:wrap}
+.roi-result-value b{font-size:clamp(22px,2.4vw,30px);letter-spacing:-1px;font-variant-numeric:tabular-nums;font-weight:800}
+.roi-result-value i{font-style:normal;font-family:var(--font-mono);font-size:10px;color:var(--sub);letter-spacing:.4px}
+.roi-result.accent .roi-result-value b{font-size:clamp(28px,3.2vw,40px)}
+.roi-result.accent{margin-top:6px;border-left:2px solid var(--accent);padding-left:16px}
+
+/* Inner pages - shared */
+section{padding:var(--sec-py) clamp(18px,6vw,90px)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(26px,4vw,44px);letter-spacing:-1.5px;font-weight:800;line-height:1.05}
+.sec-head h2 small{display:block;font-family:var(--font-mono);font-size:12px;letter-spacing:2px;color:var(--sub);font-weight:500;margin-bottom:10px;text-transform:uppercase}
+.sec-head p{color:var(--sub);font-size:14px;max-width:440px}
+.secmark{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:11px;color:var(--sub);margin-bottom:16px}
+.secmark .n{background:var(--accent);color:#fff;padding:4px 7px;border-radius:var(--radius);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:var(--radius);font-size:13px;font-weight:600;transition:transform var(--dur) var(--ease),background var(--dur) var(--ease),color var(--dur) var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:var(--accent);color:#fff}.btn-dark:hover{background:var(--accent-hover)}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}.btn-line:hover{background:var(--ink);color:#fff}
+
+/* Product detail page */
+.prod-hero{padding-top:calc(64px + 40px);background:var(--wash)}
+.prod-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,70px);align-items:center}
+.prod-hero-grid .tile{aspect-ratio:1/1.05}
+.prod-info h1{font-size:clamp(40px,6vw,72px);letter-spacing:-3px;line-height:.95}
+.prod-info .k{font-family:var(--font-mono);font-size:12px;letter-spacing:2px;color:var(--sub);text-transform:uppercase;margin-bottom:14px}
+.prod-info p{color:var(--sub);font-size:15px;margin:18px 0 24px;max-width:440px}
+.color-row{display:flex;gap:10px;align-items:center;margin-bottom:24px;flex-wrap:wrap}
+.color-row .lab{font-family:var(--font-mono);font-size:11px;color:var(--sub);letter-spacing:1px}
+
+/* Four core technologies */
+.tech-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tech{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px 26px;position:relative;overflow:hidden;transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}
+.tech:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.tech .num{font-family:var(--font-mono);font-size:44px;font-weight:800;color:#e3e6e9;line-height:1}
+.tech h3{font-size:21px;margin:14px 0 10px;letter-spacing:-.5px}
+.tech p{color:var(--sub);font-size:14px}
+.tech .mini-tag{position:absolute;top:24px;right:24px;font-family:var(--font-mono);font-size:10px;
+  letter-spacing:1px;color:var(--sub);border:1px solid var(--line);padding:5px 8px;border-radius:var(--radius)}
+
+/* Product cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,3vw,34px)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.card .tile{aspect-ratio:4/3}
+.card-body{padding:26px}
+.card-body .k{font-family:var(--font-mono);font-size:11px;letter-spacing:1.5px;color:var(--sub);text-transform:uppercase}
+.card-body h3{font-size:24px;margin:6px 0 4px}
+.card-body .desc{color:var(--sub);font-size:13px;min-height:38px}
+.card-actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.mini{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;padding:10px 16px;border:1px solid var(--line);border-radius:var(--radius);transition:background var(--dur) var(--ease),color var(--dur) var(--ease),border-color var(--dur) var(--ease)}
+.mini:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+.mini.wa:hover{background:#128C7E;border-color:#128C7E;color:#fff}
+
+/* Scenes / Service */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.scene .tile{aspect-ratio:3/3.4}
+.scene .cap{padding-top:12px;font-size:13px;font-weight:600}
+.scene .cap span{font-family:var(--font-mono);color:var(--sub);font-size:10px;margin-left:6px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px 26px}
+.svc .ic-box{width:64px;height:64px;border:0;background:none;display:grid;place-items:center;margin-bottom:18px}
+.svc-icon{width:64px;height:64px;object-fit:contain;display:block}
+.svc h4{font-size:16px;margin-bottom:8px}.svc p{font-size:13px;color:var(--sub)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.about-grid .tile{aspect-ratio:5/4}
+.lead{font-size:20px;line-height:1.6;font-weight:600;margin-bottom:16px}
+.about-txt p{color:var(--sub);font-size:14px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.stat b{display:block;font-size:30px;letter-spacing:-1px}
+.stat span{font-size:11px;color:var(--sub);font-family:var(--font-mono);letter-spacing:1px}
+
+/* Contact / Footer */
+.contact{background:var(--ink);color:#fff;text-align:center}
+.contact h2{font-size:clamp(28px,5vw,56px);letter-spacing:-1.5px;margin-top:18px}
+.contact p{color:#aeb4bb;margin:16px auto 26px;max-width:480px;font-size:14px}
+.contact .btn-dark{background:#fff;color:var(--ink)}.contact .btn-dark:hover{background:#e9eaec}
+footer{padding:56px clamp(18px,6vw,90px) 30px;background:#14171b;color:#c7ccd2}
+.foot-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid #2b3037}
+.foot-brand .logo{color:#fff}
+.foot-brand p{font-size:12px;color:#8a9098;margin-top:12px;max-width:260px}
+.socials{display:flex;gap:10px;margin-top:16px}
+.socials a{width:44px;height:44px;border:1px solid #343a42;border-radius:50%;display:grid;place-items:center;color:#c7ccd2;transition:.2s}
+.socials a svg{width:18px;height:18px;display:block}
+.socials a:hover{background:#fff;color:#14171b;border-color:#fff}
+.foot-links{display:flex;gap:50px;flex-wrap:wrap}
+.foot-links h2{font-family:var(--font-mono);font-size:11px;letter-spacing:1.5px;color:#fff;margin-bottom:14px;text-transform:uppercase}
+.foot-links a{display:block;font-size:13px;color:#9298a0;margin-bottom:9px}
+.foot-links a:hover{color:#fff}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-family:var(--font-mono);font-size:10px;color:#9aa1a9;letter-spacing:.8px}
+
+@media(max-width:860px){
+  nav.menu{display:none}
+  .nav-wa{min-height:44px}
+  .cards,.about-grid,.prod-hero-grid,.tech-grid{grid-template-columns:1fr}
+  .grid4{grid-template-columns:repeat(2,1fr)}
+  .svc-grid{grid-template-columns:1fr}
+  .view-hint{top:38%}
+  .roi-grid{grid-template-columns:1fr}
+  .roi-fields{grid-template-columns:1fr}
+}
+
+/* FAQ */
+.faq-section{background:var(--paper);border-top:1px solid var(--line);padding:var(--sec-py) clamp(18px,6vw,90px)}
+.faq-inner{max-width:900px;margin:0 auto}
+.faq-head .secmark{display:flex;align-items:center;gap:10px;font-family:var(--font-mono);
+  font-size:11px;letter-spacing:1.6px;color:var(--sub);text-transform:uppercase}
+.faq-head .secmark .n{background:var(--accent);color:#fff;font-weight:700;padding:4px 7px;border-radius:var(--radius)}
+.faq-head h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-1.2px;font-weight:800;line-height:1.1;margin-top:14px}
+.faq-list{margin-top:28px;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  min-height:56px;padding:14px 2px;cursor:pointer;font-size:15px;font-weight:600;line-height:1.45;
+  -webkit-tap-highlight-color:transparent}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";flex:none;width:28px;height:28px;display:grid;place-items:center;
+  font-size:20px;font-weight:400;color:var(--sub);transition:transform .2s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.faq-item p{padding:0 36px 18px 2px;margin:0;color:var(--sub);font-size:14px;line-height:1.7;max-width:78ch}
+@media(max-width:860px){
+  .faq-item summary{min-height:52px;font-size:14px}
+  .faq-item p{padding-right:2px}
+}
+/* V3: colors & texture driven by CSS variables (no inline styles) */
+.prod-stage[data-prod="A"]{
+  --v3-finish-0:#f7f9fa;
+  --v3-finish-1:#dfe2e5;
+  --v3-color:var(--v3-finish-0);
+  --v3-color-2:#e6ebef;
+  --v3-texture:linear-gradient(135deg,var(--v3-color) 0%,var(--v3-color-2) 100%);
+}
+.prod-stage[data-prod="A"][data-color="1"]{
+  --v3-color:var(--v3-finish-1);
+  --v3-color-2:#b9bec4;
+}
+.prod-stage[data-prod="A"] .photo{background:var(--v3-texture)}
+.prod-stage[data-prod="A"] .swatch[data-i="0"]{background:var(--v3-finish-0)}
+.prod-stage[data-prod="A"] .swatch[data-i="1"]{background:var(--v3-finish-1)}
+/* V1: single finish — all colors & texture driven by CSS variables (no inline styles) */
+.prod-stage[data-prod="B"]{
+  --v1-color:#f4f6f7;
+  --v1-color-2:#e1e5e8;
+  --v1-texture:linear-gradient(135deg,var(--v1-color) 0%,var(--v1-color-2) 100%);
+}
+.prod-stage[data-prod="B"] .photo{background:var(--v1-texture)}
+.prod-stage[data-prod="B"] .swatch{background:var(--v1-color)}
+.prod-stage.single-finish .arrow,.prod-stage.single-finish .sw-div{display:none}
+
+/* Floating email entry - fixed bottom-right, >=48px touch target, above all UI */
+.mail-fab{position:fixed;right:clamp(16px,3vw,28px);bottom:96px;z-index:60;
+  display:inline-flex;align-items:center;gap:9px;min-height:52px;min-width:52px;padding:0 18px;
+  border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;
+  letter-spacing:.2px;box-shadow:0 12px 30px rgba(20,24,30,.28);border:1px solid rgba(255,255,255,.14);
+  transition:transform .2s,background .2s,box-shadow .2s}
+.mail-fab:hover{background:#000;transform:translateY(-2px);box-shadow:0 16px 36px rgba(20,24,30,.36)}
+.mail-fab:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.mail-fab .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;
+  stroke-linecap:round;stroke-linejoin:round;display:block}
+.foot-email{display:inline-block;margin-top:2px;font-size:12px;color:#9298a0}
+.foot-email:hover{color:#fff}
+@media(max-width:860px){.mail-fab{padding:0 15px;font-size:12px;bottom:96px}}
+</style>
+  <script src="siteData.js?v=20261218d"></script>
+  <script src="preload.js?v=20261218d"></script>
+<!-- JSON-LD structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://aeonrealms.com/#organization",
+  "name": "AEONREALM",
+  "email": "Aeonrealm2020@gmail.com",
+  "url": "https://aeonrealms.com/",
+  "logo": "https://aeonrealms.com/assets/product-a-01.jpg",
+  "description": "A health-technology brand fusing PEMF, dual-wavelength red light, VAT vibration and hydrogen therapy for fast, comfortable recovery.",
+  "sameAs": [
+    "https://www.facebook.com/",
+    "https://www.instagram.com/",
+    "https://twitter.com/"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "telephone": "+86-138-0000-0000",
+    "availableLanguage": [
+      "English"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://aeonrealms.com/#website",
+  "url": "https://aeonrealms.com/",
+  "name": "AEONREALM",
+  "publisher": {
+    "@id": "https://aeonrealms.com/#organization"
+  },
+  "inLanguage": "en"
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <a class="logo" data-attr="href:brand.homeHref"><span data-text="brand.name">AEONREALM</span><small data-text="brand.tagline">HEALTH TECH</small></a>
+  <nav class="menu" data-nav>
+<a href="index.html" class="active">Home</a>
+<a href="about.html">About AEONREALM</a>
+<a href="products.html">Products</a>
+<a href="index.html#roi">ROI</a>
+<a href="scenes.html">Applications</a>
+<a href="service.html">Service</a>
+</nav>
+  <a class="nav-wa" target="_blank" rel="noopener" data-attr="href:whatsapp.href"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="WhatsApp">
+  <circle cx="16" cy="16" r="16" fill="#25D366"/>
+  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="#FFFFFF" transform="translate(6, 6) scale(0.8333)"/>
+</svg><span data-text="whatsapp.label">WhatsApp</span></a>
+</header>
+<main><section>
+  <div class="sec-head">
+    <div><div class="secmark"><span class="n" data-text="pages.products.markNum">01</span><span data-text="pages.products.markText">PRODUCTS / FLAGSHIP</span></div>
+    <h2><small data-text="pages.products.small">Our products</small><span data-text="pages.products.heading">Products</span></h2></div>
+    <p data-text="pages.products.intro">Two flagship models, each in five finishes. Explore the details or order directly via WhatsApp.</p>
+  </div>
+  <div class="cards" data-list="cards"></div>
+</section></main>
+<footer>
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a class="logo" data-attr="href:brand.homeHref"><span data-text="brand.name">AEONREALM</span><small data-text="brand.tagline">HEALTH TECH</small></a>
+      <p data-text="brand.description">A health-technology brand fusing PEMF, dual-wavelength red light, VAT vibration and hydrogen therapy for fast, comfortable recovery.</p>
+      <div class="socials" data-social-icons>
+<a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="Facebook">
+  <circle cx="16" cy="16" r="16" fill="#1877F2"/>
+  <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" fill="#FFFFFF" transform="translate(9.82, 6) scale(0.0390625)"/>
+</svg></a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="Instagram">
+  <defs>
+    <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FEDA75"/>
+      <stop offset="25%" stop-color="#FA7E1E"/>
+      <stop offset="50%" stop-color="#D62976"/>
+      <stop offset="75%" stop-color="#962FBF"/>
+      <stop offset="100%" stop-color="#4F5BD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#ig-grad)"/>
+  <rect x="7" y="7" width="18" height="18" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+  <circle cx="16" cy="16" r="4.2" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+  <circle cx="21.3" cy="10.7" r="1.3" fill="#FFFFFF"/>
+</svg></a>
+<a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="X (Twitter)">
+  <circle cx="16" cy="16" r="16" fill="#000000"/>
+  <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#FFFFFF" transform="translate(8.56, 8.56) scale(0.62)"/>
+</svg></a>
+<a href="https://wa.me/8618625072570" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="18" height="18" role="img" aria-label="WhatsApp">
+  <circle cx="16" cy="16" r="16" fill="#25D366"/>
+  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="#FFFFFF" transform="translate(6, 6) scale(0.8333)"/>
+</svg></a>
+</div>
+    </div>
+    <div class="foot-links">
+      <div><h2 data-text="footer.exploreTitle">Explore</h2><div data-footer-nav>
+<a href="index.html">Home</a>
+<a href="about.html">About AEONREALM</a>
+<a href="products.html">Products</a>
+<a href="index.html#roi">ROI</a>
+<a href="scenes.html">Applications</a>
+<a href="service.html">Service</a>
+</div></div>
+      <div><h2 data-text="footer.socialTitle">Social</h2><div data-footer-social>
+<a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://twitter.com/" target="_blank" rel="noopener">Twitter / X</a>
+<a href="https://wa.me/8618625072570" target="_blank" rel="noopener">WhatsApp</a>
+</div><a class="foot-email" href="mailto:Aeonrealm2020@gmail.com">Aeonrealm2020@gmail.com</a></div>
+    </div>
+  </div>
+  <div class="foot-bottom"><span data-text="footer.copyright">© 2026 AEONREALM HEALTH TECH. ALL RIGHTS RESERVED.</span><span data-text="footer.note">Digital product catalog · Grayscale label edition v2.0</span></div>
+</footer>
+
+
+<a class="mail-fab" href="mailto:Aeonrealm2020@gmail.com" title="Aeonrealm2020@gmail.com" aria-label="Email us at Aeonrealm2020@gmail.com"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Email us</span></a>
+
+<script src="site.js?v=20261218d"></script>
+</body>
+</html>

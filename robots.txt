@@ -1,0 +1,18 @@
+# PLACEHOLDER DOMAIN: replace https://aeonrealms.com with the real domain
+User-agent: *
+Allow: /
+
+# AI search / LLM crawlers are explicitly welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://aeonrealms.com/sitemap.xml
