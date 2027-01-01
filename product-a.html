@@ -90,13 +90,13 @@ a{color:inherit;text-decoration:none}
     --maxw:1180px;
   }
 .v3-doc, .v3-doc *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:hidden}
 .v3-doc{
     font-family:var(--font-body);
     background:var(--bg);color:var(--ink);
     line-height:1.6;
     -webkit-font-smoothing:antialiased;line-height:1.5;
-    font-feature-settings:"ss01","cv05";
+    font-feature-settings:"ss01","cv05";overflow-wrap:break-word;
   }
 .v3-doc img{display:block;max-width:100%}
 .v3-doc a{color:inherit;text-decoration:none}
@@ -146,7 +146,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .v3-doc .tags span{display:flex;align-items:center;gap:14px}
 .v3-doc .tags span:not(:last-child)::after{content:"·";color:var(--teal);font-size:16px;line-height:0}
 .v3-doc .hero-media{position:relative;display:flex;flex-direction:column;align-items:center}
-.v3-doc .hero-media::before{content:"";position:absolute;inset:-8% -12%;background:radial-gradient(ellipse at 50% 45%,rgba(47,158,143,.13),rgba(47,158,143,0) 68%);z-index:-1}
+.v3-doc .hero-media::before{content:"";position:absolute;inset:-8% 0;background:radial-gradient(ellipse at 50% 45%,rgba(47,158,143,.13),rgba(47,158,143,0) 68%);z-index:-1}
 .v3-doc .device-card{border-radius:var(--radius-lg);overflow:hidden;box-shadow:0 24px 60px rgba(23,26,24,.1);background:#eceeea;width:100%}
 .v3-doc .device-card img{width:100%;height:auto}
 .v3-doc .cap{margin-top:14px;font-size:12px;color:var(--muted);letter-spacing:.04em}
@@ -206,7 +206,8 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .v3-doc .econ h2{color:#fff}
 .v3-doc .econ .eyebrow{color:#6fd0bd}
 .v3-doc .econ-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:22px;margin-top:36px}
-.v3-doc .panel{background:var(--dark-2);border:1px solid #333d37;border-radius:var(--radius);padding:28px}
+.v3-doc .panel{background:var(--dark-2);border:1px solid #333d37;border-radius:var(--radius);padding:28px;overflow-x:auto}
+.v3-doc .panel table{min-width:100%}
 .v3-doc .panel .lbl{font-size:11px;font-weight:800;letter-spacing:.16em;color:#7fd3c2;margin-bottom:18px}
 .v3-doc .assume{display:flex;justify-content:space-between;gap:20px;padding:9px 0;border-bottom:1px solid #333d37;font-size:13.5px}
 .v3-doc .assume:last-child{border-bottom:0}
@@ -253,6 +254,9 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .v3-doc .hero-media{max-width:660px;margin:0 auto}
 .v3-doc .mode-grid{grid-template-columns:repeat(3,1fr)}
 .v3-doc .econ-grid{grid-template-columns:1fr}}
+@media(max-width:860px){.v3-doc .grid-3, .v3-doc .grid-4{grid-template-columns:1fr}
+.v3-doc .mode-grid{grid-template-columns:repeat(2,1fr)}
+.v3-doc .steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.v3-doc section{padding:72px 22px}
 .v3-doc .nav{padding:0 22px}
 .v3-doc .hero-meta{left:22px;right:22px}
@@ -264,6 +268,13 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .v3-doc .tl-points .pt span{font-size:9px}}
 @media(max-width:460px){.v3-doc .mode-grid{grid-template-columns:1fr 1fr;gap:10px}
 .v3-doc .steps{grid-template-columns:1fr}}
+@media(max-width:360px){.site-shell header.nav{padding:0 12px}
+.site-shell .logo{font-size:17px;letter-spacing:3px}
+.site-shell .nav-wa{padding:6px 9px;font-size:11px}
+.v3-doc .hero h1{font-size:40px}
+.v3-doc .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.v3-doc .stat{padding:14px 10px}
+.v3-doc .stat span{font-size:9px;letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 .v3-doc .reveal{opacity:1;transform:none;transition:none}}
 .v3-doc{padding-top:64px}
@@ -441,7 +452,7 @@ body{background:#f3f4f0}
       <div class="card seq-card reveal"><span class="top" style="background:var(--slate)"></span><span class="num">04</span><h3>Downshift</h3><p>Vibroacoustic sound translates cellular change into felt relaxation and sleep readiness.</p></div>
     </div>
     <div class="timeline reveal">
-      <div class="track"></div><div class="fill" style="width:100%"></div>
+      <div class="track"></div><div class="fill" style="width:calc(100% - 12px)"></div>
       <div class="tl-points">
         <div class="pt"><span class="tl-dot"></span><span>START</span></div>
         <div class="pt"><span class="tl-dot"></span><span>CHARGE + REPAIR</span></div>
