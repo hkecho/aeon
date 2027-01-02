@@ -38,6 +38,17 @@
     console.warn("[AEONREALM] Missing icon: " + id);
     return document.createDocumentFragment();
   }
+  /* Monochrome variant (footer social icons): falls back to the colored icon. */
+  function monoIcon(id) {
+    var key = id.indexOf("ico-") === 0 ? id.slice(4) : id;
+    var svg = D.iconsMono && D.iconsMono[key];
+    if (svg) {
+      var tpl = document.createElement("template");
+      tpl.innerHTML = svg;
+      return tpl.content.cloneNode(true);
+    }
+    return icon(id);
+  }
   /* Cache-buster: replaces images with the same filename must not show the old picture. */
   function assetUrl(src) {
     if (!src || !D.assetVersion) return src;
@@ -130,6 +141,98 @@
         a.classList.toggle("active", a.getAttribute("href") === target);
       });
     });
+
+    /* ===== Mobile nav drawer: hamburger toggle (<=860px, CSS handles visibility) ===== */
+    var headerNav = nav.closest ? nav.closest("header") : document.querySelector("header.nav");
+    if (headerNav) {
+      nav.id = nav.id || "site-nav";
+      var navToggle = make("button", "nav-toggle");
+      navToggle.type = "button";
+      navToggle.setAttribute("aria-label", "Open menu");
+      navToggle.setAttribute("aria-controls", nav.id);
+      navToggle.setAttribute("aria-expanded", "false");
+      for (var t = 0; t < 3; t++) navToggle.appendChild(make("span"));
+      /* Keep the hamburger last so header order is: logo | nav | WhatsApp | Email | menu */
+      headerNav.appendChild(navToggle);
+
+      /* Drawer bottom action bar: WhatsApp (primary) + Email (secondary), hidden on desktop by CSS */
+      var ctaGroup = make("div", "nav-cta-group");
+      var ctaWa = make("a", "nav-cta nav-cta-wa");
+      ctaWa.href = D.whatsapp.href;
+      ctaWa.target = "_blank";
+      ctaWa.rel = "noopener";
+      ctaWa.appendChild(monoIcon("ico-whatsapp"));
+      ctaWa.appendChild(make("span", "", D.whatsapp.ctaLabel || "Contact us on WhatsApp"));
+      var ctaMail = make("a", "nav-cta nav-cta-email");
+      ctaMail.href = (D.email && D.email.href) || "mailto:aeonrealm2020@gmail.com";
+      ctaMail.appendChild(monoIcon("ico-envelope"));
+      ctaMail.appendChild(make("span", "", (D.email && D.email.ctaLabel) || "Email us"));
+      ctaGroup.appendChild(ctaWa);
+      ctaGroup.appendChild(ctaMail);
+      nav.appendChild(ctaGroup);
+
+      /* Dimmed overlay behind the drawer */
+      var navOverlay = make("div", "nav-overlay");
+      navOverlay.setAttribute("aria-hidden", "true");
+      document.body.appendChild(navOverlay);
+
+      var lockScroll = function (lock) {
+        if (lock) {
+          var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+          navOverlay.setAttribute("data-lock-y", String(y));
+          document.body.style.top = -y + "px";
+          document.body.classList.add("nav-locked");
+        } else {
+          var y2 = parseFloat(navOverlay.getAttribute("data-lock-y") || "0");
+          document.body.classList.remove("nav-locked");
+          document.body.style.top = "";
+          var root = document.documentElement;
+          var prev = root.style.scrollBehavior;
+          root.style.scrollBehavior = "auto";
+          window.scrollTo(0, y2);
+          root.style.scrollBehavior = prev;
+        }
+      };
+
+      var setNavOpen = function (open) {
+        if (open === nav.classList.contains("open")) return;
+        nav.classList.toggle("open", open);
+        navOverlay.classList.toggle("show", open);
+        navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        headerNav.classList.toggle("menu-open", open);
+        lockScroll(open);
+      };
+      navToggle.addEventListener("click", function () {
+        setNavOpen(!nav.classList.contains("open"));
+      });
+      nav.addEventListener("click", function (e) {
+        var link = e.target && e.target.closest ? e.target.closest("a") : null;
+        if (link) setNavOpen(false);
+      });
+      navOverlay.addEventListener("click", function () {
+        setNavOpen(false);
+      });
+      document.addEventListener("click", function (e) {
+        if (!nav.classList.contains("open")) return;
+        if (headerNav.contains(e.target) || navOverlay === e.target) return;
+        setNavOpen(false);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && nav.classList.contains("open")) setNavOpen(false);
+      });
+      window.addEventListener("resize", function () {
+        if (window.innerWidth > 860) setNavOpen(false);
+      });
+
+      /* Sticky header shadow once the page is scrolled */
+      var onScroll = function () {
+        var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+        headerNav.classList.toggle("nav-scrolled", y > 8);
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+    }
   }
 
   var iconBox = document.querySelector("[data-social-icons]");
